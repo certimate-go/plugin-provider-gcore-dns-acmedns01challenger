@@ -1,0 +1,4 @@
+{
+  "plugin.gcore-dns.name": "G-Core",
+  "plugin.gcore-dns.description": "ACME DNS-01 via G-Core."
+}

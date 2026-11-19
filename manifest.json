@@ -1,0 +1,18 @@
+{
+  "access_provider_type": "gcore",
+  "binary": "gcore-dns.exe",
+  "capability": "dns",
+  "description": "ACME DNS-01 via G-Core.",
+  "display_name_key": "plugin.gcore-dns.name",
+  "icon": "icon.svg",
+  "min_core_version": "",
+  "protocol_version": 4,
+  "provider_type": "gcore-dns",
+  "provider_aliases": [
+    "gcore"
+  ],
+  "usages": [
+    "dns"
+  ],
+  "version": "0.1.0"
+}
