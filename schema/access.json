@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "gcore",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "apiToken",
+        "valueType": "secret",
+        "labelKey": "plugin.gcore-dns.access.apiToken.label",
+        "placeholderKey": "plugin.gcore-dns.access.apiToken.placeholder",
+        "tooltipKey": "plugin.gcore-dns.access.apiToken.tooltip",
+        "tooltipHtml": true,
+        "default": "",
+        "secret": true,
+        "autoComplete": "new-password",
+        "required": true
+      }
+    ]
+  }
+}

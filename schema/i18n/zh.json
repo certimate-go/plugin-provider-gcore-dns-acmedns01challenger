@@ -1,4 +1,8 @@
 {
   "plugin.gcore-dns.name": "G-Core",
-  "plugin.gcore-dns.description": "通过 G-Core 完成 ACME DNS-01 验证。"
+  "plugin.gcore-dns.description": "通过 G-Core 完成 ACME DNS-01 验证。",
+  "plugin.gcore-dns.access.name": "G-Core",
+  "plugin.gcore-dns.access.apiToken.label": "G-Core API Token",
+  "plugin.gcore-dns.access.apiToken.placeholder": "请输入 G-Core API Token",
+  "plugin.gcore-dns.access.apiToken.tooltip": "这是什么？请参阅 <a href=\"https://api.gcore.com/docs/iam#section/Authentication\" target=\"_blank\">https://api.gcore.com/docs/iam#section/Authentication</a>"
 }
