@@ -1,4 +1,8 @@
 {
   "plugin.gcore-dns.name": "G-Core",
-  "plugin.gcore-dns.description": "ACME DNS-01 via G-Core."
+  "plugin.gcore-dns.description": "ACME DNS-01 via G-Core.",
+  "plugin.gcore-dns.access.name": "G-Core",
+  "plugin.gcore-dns.access.apiToken.label": "G-Core API token",
+  "plugin.gcore-dns.access.apiToken.placeholder": "Please enter G-Core API token",
+  "plugin.gcore-dns.access.apiToken.tooltip": "For more information, see <a href=\"https://api.gcore.com/docs/iam#section/Authentication\" target=\"_blank\">https://api.gcore.com/docs/iam#section/Authentication</a>"
 }
